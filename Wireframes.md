@@ -1,3 +1,3 @@
 # Wireframes
 
-# Splash Page
+## Splash Page
