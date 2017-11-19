@@ -24,6 +24,9 @@
 ## Album Show
 ![Album Show](https://github.com/jdoyle5/flickr/blob/8354000c7799665f885dbae915d690c5a3a3fe82/Album%20Show.png)
 
+## Tag Show
+![Tag Show](https://github.com/jdoyle5/flickr/blob/8354000c7799665f885dbae915d690c5a3a3fe82/Tag%20Show.png)
+
 ## New Photo Form
 ![New Photo Form](https://github.com/jdoyle5/flickr/blob/8354000c7799665f885dbae915d690c5a3a3fe82/Photo%20Show%20copy.png)
 
