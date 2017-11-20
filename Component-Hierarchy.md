@@ -7,11 +7,34 @@
   * Footer
 
 ## Session Form
- * Session Form Container
-   * Session Form 
+ * SessionFormContainer
+   * SessionForm 
 
-## Profile/Photo Index
- * Photo Container
+## Dashboard/Photo Index
+ * PhotoIndexContainer
    * PhotoIndex
      * PhotoIndexItem
+
+## Photo Show 
+ * PhotoShowContainer
+   * PhotoShow
+   * CommentForm
+     * CommentItem
+
+## Album Show
+ * AlbumShowContainer
+   * AlbumShow
+
+## Photo Form
+ * PhotoFormContainer
+   * PhotoForm
+
+## Album Form
+ * AlbumFormContainer
+   * AlbumForm
+
+## Tags Show
+ * TagShowContainer
+   * TagShow
+
 
