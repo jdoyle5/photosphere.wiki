@@ -2,12 +2,12 @@
 
 ## General
 * App
- * Navbar
- * MainPage
- * Footer
+  * Navbar
+  * MainPage
+  * Footer
 
 ## Session Form
  * Session Form Container
- * Session Form 
+  * Session Form 
 
 ## 
