@@ -21,6 +21,11 @@
    * CommentForm
      * CommentItem
 
+## Album Index
+ * AlbumIndexContainer
+   * AlbumIndex
+     * AlbumIndexItem
+
 ## Album Show
  * AlbumShowContainer
    * AlbumShow
