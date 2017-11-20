@@ -19,7 +19,7 @@
   * **DELETE /api/photos/:photoId** - delete a photo
  ### Albums
   * **GET /api/users/:userId/albums** - returns user's albums
-  * **GET /api/albums/:id - return specific album
+  * **GET /api/albums/:id** - return specific album
   * **POST /api/albums** - create an album
   * **PATCH /api/albums/:id** - update an album
   * **DELETE /api/albums/:id** - delete an album
