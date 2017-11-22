@@ -6,7 +6,6 @@
  * **/users/:userId** - photos and albums for user
  * **/photos/new** - upload new photo
  * **/photos/:photoId** - show photo
- * **/albums/new** - create new album
  * **/users/:userId/albums** - show user's albums
  * **/tags/:tagsId** - show photos for specific tag
 ## API Endpoints
