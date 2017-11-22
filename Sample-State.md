@@ -56,14 +56,6 @@
             name: “drone”
           }
         },
-        albums {
-          1: {
-            id: 1,
-            title: “A Day In The Park“,
-            user_id: 3,
-            photos: [3, 4, 5, 6, 7]
-          }
-        }
       },
       ui: {
         loading: true/false
