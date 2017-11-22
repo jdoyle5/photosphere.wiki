@@ -14,8 +14,8 @@ Flickr is a social media application that allows users to publicly share their p
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
 
-### 5. Albums
-* Users can organize their photos into albums
+### 5. Likes
+* Users can like photos
 * Adequate styling
 * Smooth, bug-free navigation
 * Adequate and appropriate seeds to demonstrate the feature
