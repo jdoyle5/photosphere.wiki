@@ -2,6 +2,8 @@ Welcome to the flickr wiki!
 
 # Flickr Design Documents
 
+[Photosphere](https://photosphere-aa.herokuapp.com/#/) 
+
 
 * [MVP List](https://github.com/jdoyle5/flickr/wiki/MVP-List)
 * [Wireframes](https://github.com/jdoyle5/flickr/wiki/Wireframes)
